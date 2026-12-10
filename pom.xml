@@ -179,7 +179,7 @@
 
             <!-- Common Module -->
             <dependency>
-                <groupId>net.xdclass</groupId>
+                <groupId>cn.xztxnb</groupId>
                 <artifactId>common</artifactId>
                 <version>${project.version}</version>
             </dependency>
@@ -189,7 +189,7 @@
 
 
     <build>
-        <finalName>dcloud-interview</finalName>
+        <finalName>cloud-interview</finalName>
         <plugins>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
